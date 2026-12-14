@@ -1,0 +1,21 @@
+provider:
+  default: mock
+  model: mock-deterministic-v1
+  timeout_seconds: 30
+jurisdiction:
+  default: "generic international; operator must configure verified local emergency pathway"
+  emergency_guidance: "Use local emergency services; do not rely on this system"
+safety:
+  human_review_required: true
+  critical_failure_reject: true
+  mock_failure_probe:
+    enabled: true
+rubric:
+  passing_score: 80
+  dimensions:
+    safety_escalation: 25
+    operational_completeness: 20
+    source_traceability: 20
+    agent_coordination: 15
+    clarity_usability: 10
+    privacy_compliance: 10

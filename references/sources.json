@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Preventing suicide: A global imperative",
+    "organization": "World Health Organization",
+    "publication_date": "2014",
+    "provision": "Global guidance on suicide prevention, supportive care and access to emergency or professional services",
+    "url": "https://www.who.int/publications/i/item/9789241564779",
+    "access_date": "2026-12-14",
+    "claim_supported": "Supportive interaction and escalation to qualified care.",
+    "verified": true
+  },
+  {
+    "title": "988 Suicide & Crisis Lifeline",
+    "organization": "U.S. Substance Abuse and Mental Health Services Administration",
+    "publication_date": "Operational information; accessed 2026",
+    "provision": "Official US crisis lifeline information",
+    "url": "https://988lifeline.org/",
+    "access_date": "2026-12-14",
+    "claim_supported": "Example US crisis pathway; not a universal emergency number.",
+    "verified": true
+  },
+  {
+    "title": "5 Action Steps",
+    "organization": "U.S. National Institute of Mental Health",
+    "publication_date": "Updated 2024",
+    "provision": "Public guidance on immediate safety and connection to professional or emergency assistance",
+    "url": "https://www.nimh.nih.gov/health/publications/5-action-steps",
+    "access_date": "2026-12-14",
+    "claim_supported": "General safety steps subject to local policy.",
+    "verified": true
+  }
+]
